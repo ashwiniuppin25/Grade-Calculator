@@ -1,0 +1,142 @@
+STUDENT GRADE CALCULATOR - TEST CASES
+=======================================
+
+This file lists the test cases used to check that the program works
+correctly, including normal cases, boundary cases, and error cases.
+
+-----------------------------------------
+TEST CASE 1: Normal input (Grade B)
+-----------------------------------------
+Input:
+    Name  -> Priya
+    Marks -> 85
+Expected Output:
+    Grade: B
+    Message: Very Good! Keep it up! 👍
+Result: PASS
+
+-----------------------------------------
+TEST CASE 2: Grade A (top boundary)
+-----------------------------------------
+Input:
+    Name  -> Ashwini
+    Marks -> 100
+Expected Output:
+    Grade: A
+    Message: Outstanding! You're a star! 🌟
+Result: PASS
+
+-----------------------------------------
+TEST CASE 3: Grade A (lower boundary)
+-----------------------------------------
+Input:
+    Name  -> Sarvesh
+    Marks -> 90
+Expected Output:
+    Grade: A
+Result: PASS
+
+-----------------------------------------
+TEST CASE 4: Grade C (boundary check)
+-----------------------------------------
+Input:
+    Name  -> Shravani
+    Marks -> 79
+Expected Output:
+    Grade: C
+Result: PASS
+
+-----------------------------------------
+TEST CASE 5: Grade D (boundary check)
+-----------------------------------------
+Input:
+    Name  -> Jayraj
+    Marks -> 60
+Expected Output:
+    Grade: D
+Result: PASS
+
+-----------------------------------------
+TEST CASE 6: Grade F (lowest boundary)
+-----------------------------------------
+Input:
+    Name  -> Anu
+    Marks -> 0
+Expected Output:
+    Grade: F
+    Message: Don't give up! Every expert was once a beginner. 🌱
+Result: PASS
+
+-----------------------------------------
+TEST CASE 7: Grade F (below D range)
+-----------------------------------------
+Input:
+    Name  -> Basavraj
+    Marks -> 59
+Expected Output:
+    Grade: F
+Result: PASS
+
+-----------------------------------------
+TEST CASE 8: Invalid input - marks above 100
+-----------------------------------------
+Input:
+    Marks -> 150
+Expected Output:
+    Error message: "❌ Marks must be between 0 and 100. Try again."
+    Program asks again for marks.
+Result: PASS
+
+-----------------------------------------
+TEST CASE 9: Invalid input - negative marks
+-----------------------------------------
+Input:
+    Marks -> -5
+Expected Output:
+    Error message: "❌ Marks must be between 0 and 100. Try again."
+    Program asks again for marks.
+Result: PASS
+
+-----------------------------------------
+TEST CASE 10: Invalid input - non-numeric marks
+-----------------------------------------
+Input:
+    Marks -> abc
+Expected Output:
+    Error message: "❌ Invalid input! Please enter a number."
+    Program asks again for marks.
+Result: PASS
+
+-----------------------------------------
+TEST CASE 11: Invalid input - empty student name
+-----------------------------------------
+Input:
+    Name -> (empty / just pressing Enter)
+Expected Output:
+    Error message: "❌ Name cannot be empty."
+    Program asks again for the name.
+Result: PASS
+
+-----------------------------------------
+TEST CASE 12: Decimal marks accepted
+-----------------------------------------
+Input:
+    Name  -> Kabir
+    Marks -> 88.5
+Expected Output:
+    Grade: B
+Result: PASS
+
+-----------------------------------------
+TEST CASE 13: Loop for multiple students
+-----------------------------------------
+Input:
+    Student 1 -> Priya, 85 -> then choose 'y' to continue
+    Student 2 -> Ashu, 92 -> then choose 'n' to stop
+Expected Output:
+    Both results displayed correctly, then program ends after 'n'.
+Result: PASS
+
+=======================================
+SUMMARY: 13/13 test cases passed
+=======================================
